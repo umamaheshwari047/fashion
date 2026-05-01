@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uma Maheshwari | Premium Women's Clothing</title>
+  <meta name="description" content="Discover premium women's clothing, elegant sarees, and modern dresses at Uma Maheshwari.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="logo">Uma Maheshwari</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#catalog">Catalog</a></li>
+      <li><a href="#collections">Collections</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger">
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-image-container">
+      <img src="assets/hero_banner.png" alt="Elegant woman in luxury ethnic wear" class="hero-image">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">Elegance Redefined.</h1>
+      <p class="hero-subtitle">Discover our exclusive collection of luxurious ethnic and modern wear.</p>
+      <a href="#catalog" class="cta-button">Shop the Collection</a>
+    </div>
+  </section>
+
+  <!-- Catalog Section -->
+  <section id="catalog" class="catalog">
+    <div class="section-header">
+      <h2>The Catalog</h2>
+      <p>Curated styles for the modern woman</p>
+    </div>
+    
+    <div class="filter-container">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="sarees">Sarees</button>
+      <button class="filter-btn" data-filter="dresses">Dresses</button>
+      <button class="filter-btn" data-filter="ethnic">Ethnic Wear</button>
+    </div>
+
+    <div class="catalog-grid">
+      <!-- Item 1 -->
+      <div class="catalog-item" data-category="sarees">
+        <div class="item-image-wrapper">
+          <img src="assets/catalog_saree.png" alt="Designer Saree" loading="lazy">
+          <div class="item-overlay">
+            <button class="quick-view">Quick View</button>
+          </div>
+        </div>
+        <div class="item-details">
+          <h3>Midnight Silk Saree</h3>
+          <p class="price">₹12,499</p>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="catalog-item" data-category="dresses">
+        <div class="item-image-wrapper">
+          <img src="assets/catalog_dress.png" alt="Modern Designer Dress" loading="lazy">
+          <div class="item-overlay">
+            <button class="quick-view">Quick View</button>
+          </div>
+        </div>
+        <div class="item-details">
+          <h3>Ivory Elegance Gown</h3>
+          <p class="price">₹8,999</p>
+        </div>
+      </div>
+      
+      <!-- Item 3 -->
+      <div class="catalog-item" data-category="ethnic">
+        <div class="item-image-wrapper">
+          <img src="assets/hero_banner.png" alt="Luxury Ethnic Wear" loading="lazy" style="object-fit: cover;">
+          <div class="item-overlay">
+            <button class="quick-view">Quick View</button>
+          </div>
+        </div>
+        <div class="item-details">
+          <h3>Royal Heritage Lehenga</h3>
+          <p class="price">₹24,999</p>
+        </div>
+      </div>
+
+      <!-- Item 4 (Placeholder) -->
+      <div class="catalog-item" data-category="sarees">
+        <div class="item-image-wrapper placeholder-wrapper">
+          <div class="placeholder-img">New Arrival Coming Soon</div>
+          <div class="item-overlay">
+            <button class="quick-view">Notify Me</button>
+          </div>
+        </div>
+        <div class="item-details">
+          <h3>Golden Weave Saree</h3>
+          <p class="price">₹15,000</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="footer-content">
+      <div class="brand-info">
+        <h2>Uma Maheshwari</h2>
+        <p>Premium Women's Clothing & Catalog</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Contact Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Uma Maheshwari. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
